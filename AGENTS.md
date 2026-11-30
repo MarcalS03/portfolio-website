@@ -21,6 +21,6 @@
   so the section renders only `data-analysis` projects. Keep the `fuga-ml`
   entry in `src/data/projects.ts` and its thumbnail in `ProjectCard.tsx` even
   though nothing displays them; they are not dead code to clean up. FugaML
-  stays on the CV until replacement projects are ready.
+  is no longer on the CV (`public/resume.pdf`).
 - Site title and positioning: use "Data Analyst" to match `public/resume.pdf`,
   rather than the earlier "Data Analyst & ML Engineer" wording.

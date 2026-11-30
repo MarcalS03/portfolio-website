@@ -2,9 +2,9 @@ import { projects } from "@/data/projects";
 import { ProjectGrid } from "./ProjectGrid";
 
 // Machine Learning Projects tab is hidden while the Data Analysis project
-// lineup grows; FugaML will come off the CV once replacement projects are
-// ready. Re-add the category switcher from git history if there is a new ML
-// project to show.
+// lineup grows; FugaML is no longer on the CV (public/resume.pdf). Re-add
+// the category switcher from git history if there is a new ML project to
+// show.
 const visibleProjects = projects.filter(
   (project) => project.category === "data-analysis",
 );
